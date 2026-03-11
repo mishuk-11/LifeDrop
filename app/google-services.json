@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "32651393407",
+    "project_id": "lifedrop-4d23d",
+    "storage_bucket": "lifedrop-4d23d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:32651393407:android:f4757905f6c2f97e00c24a",
+        "android_client_info": {
+          "package_name": "com.life.drop"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "32651393407-2h665ulqqqqj6hb2m9gda3tiekslhm93.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.life.drop",
+            "certificate_hash": "c95f92a86b3693dc2593ce92ddc59c56d057ed54"
+          }
+        },
+        {
+          "client_id": "32651393407-vvtqalf8asgo61lkst0bqfu5a3b64uvn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAiPg-aML_b08b3Q6xqWV606USxnU6UxL8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "32651393407-vvtqalf8asgo61lkst0bqfu5a3b64uvn.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

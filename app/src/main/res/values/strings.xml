@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LifeDrop</string>
+    <string name="default_web_client_id" translatable="false">32651393407-vvtqalf8asgo61lkst0bqfu5a3b64uvn.apps.googleusercontent.com</string>
+</resources>
